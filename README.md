@@ -22,8 +22,8 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for how the layers fit together.
 You need Node.js 20 or later, npm, and git.
 
 ```sh
-git clone <this repo's URL>
-cd library-exercise
+git clone https://github.com/jeanflower/Library.git
+cd Library
 npm install          # also downloads the Cypress binary, which takes a few minutes
 ```
 
